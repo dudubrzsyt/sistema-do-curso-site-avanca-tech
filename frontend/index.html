@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Avança Tech</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: #fff;
+      color: #111;
+    }
+
+    header {
+      background-color: #111;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1300px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #00e0ff;
+    }
+
+    .logo span {
+      color: white;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .btn-contato {
+      background-color: #00fff7;
+      color: black;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .destaque {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 60px 30px;
+      max-width: 1300px;
+      margin: auto;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .grid-imagens {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      flex: 1;
+    }
+
+    .grid-imagens img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+
+    .texto-destaque {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .texto-destaque h1, .texto-destaque h2 {
+      font-size: 2.5em;
+      line-height: 1.3;
+    }
+
+    .cadastro {
+      padding: 60px 30px;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+    .cadastro form {
+      max-width: 500px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+
+    .cadastro input,
+    .cadastro button {
+      padding: 12px;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .cadastro button {
+      background-color: #00bb5e;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5b;
+    }
+
+    footer {
+      background: #0d0d0d;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MENU -->
+  <header>
+    <div class="container">
+      <div class="logo">AVANÇA<span>TECH</span></div>
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#cadastro">Inscreva-se</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="btn-contato">Entre em contato</a>
+    </div>
+  </header>
+
+  <!-- DESTAQUE COM IMAGENS -->
+  <section class="destaque" id="inicio">
+    <div class="grid-imagens">
+      <img src="https://cdn.pixabay.com/photo/2017/08/10/07/32/code-2619044_1280.jpg" alt="Programador escrevendo código" loading="lazy">
+      <img src="https://cdn.pixabay.com/photo/2019/06/17/19/48/source-4280758_1280.jpg" alt="Código em tela" loading="lazy">
+      <img src="https://cdn.pixabay.com/photo/2018/05/08/08/36/technology-3389906_1280.jpg" alt="Desenvolvedor em trabalho" loading="lazy">
+      <img src="https://cdn.pixabay.com/photo/2017/01/06/19/15/programming-1955235_1280.jpg" alt="Monitor com código de software" loading="lazy">
+    </div>
+
+    <div class="texto-destaque">
+      <h1>Transforme ideias<br>em realidade<br>através da<br><strong>programação</strong><br>CURSO GRATUITO</h1>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE CURSOS -->
+  <section class="destaque" id="cursos">
+    <div class="texto-destaque">
+      <h2>Nossos Cursos</h2>
+      <p>Aprenda programação do básico ao avançado com instrutores experientes.</p>
+    </div>
+
+    <div class="grid-imagens">
+      <img src="https://cdn.pixabay.com/photo/2021/02/19/15/38/code-6036623_1280.jpg" alt="Professor ensinando programação" loading="lazy">
+      <img src="https://cdn.pixabay.com/photo/2021/03/01/10/48/laptop-6054385_1280.jpg" alt="Aula prática de código" loading="lazy">
+      <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg" alt="Pessoa digitando código" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE CADASTRO -->
+  <section class="cadastro" id="cadastro">
+    <h2>Inscreva-se</h2>
+    <form id="cadastroForm">
+      <input type="text" name="nome" placeholder="Nome completo" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="text" name="cpf" placeholder="CPF" required>
+      <input type="number" name="idade" id="idade" placeholder="Idade" required>
+      <input type="password" name="senha" placeholder="Senha" required>
+
+      <div id="responsaveis" style="display: none;">
+        <input type="text" name="pai" placeholder="Nome do pai">
+        <input type="text" name="mae" placeholder="Nome da mãe">
+      </div>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <a href="https://wa.me/5511978635333" target="_blank" class="btn-whatsapp">
+      📲 Falar com o professor no WhatsApp
+    </a>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer id="contato">
+    <p>Avança Tech - Av. Interlagos, 6122 - SP</p>
+    <p>Email: avancatechinterlagos9@gmail.com | WhatsApp: (11) 97863-5333</p>
+    <p>&copy; 2025 Avança Tech</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const idadeInput = document.getElementById("idade");
+    const responsaveisDiv = document.getElementById("responsaveis");
+
+    idadeInput.addEventListener("input", function () {
+      const idade = parseInt(this.value);
+      responsaveisDiv.style.display = idade < 18 ? "block" : "none";
+    });
+
+    document.getElementById("cadastroForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      const dados = {
+        nome: this.nome.value,
+        email: this.email.value,
+        cpf: this.cpf.value,
+        idade: this.idade.value,
+        senha: this.senha.value,
+        pai: this.pai?.value || "",
+        mae: this.mae?.value || ""
+      };
+
+      const resposta = await fetch("http://localhost:3000/cadastro", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(dados)
+      });
+
+      const resultado = await resposta.json();
+      alert(resultado.mensagem || "Cadastro enviado com sucesso!");
+      this.reset();
+      responsaveisDiv.style.display = "none";
+    });
+  </script>
+</body>
+</html>
+<!-- FIM DO CÓDIGO -->
+<!-- Este é um exemplo de página HTML para o site Avança Tech, com seções de destaque, cursos, cadastro e contato. O formulário de cadastro inclui campos para nome, email, CPF, idade e senha, além de campos adicionais para responsáveis se a idade for menor que 18 anos. O script JavaScript lida com a exibição condicional dos campos e o envio dos dados para um servidor local. -->
+<!-- O layout é responsivo e utiliza uma paleta de cores sóbria, com destaque para o uso de imagens relacionadas à programação. O rodapé contém informações de contato e localização da instituição. -->
+<!-- O site é otimizado para SEO com uso de tags semânticas e atributos alt nas imagens. -->
+<!-- As fontes são carregadas do Google Fonts para garantir uma tipografia moderna e legível. -->
+<!-- O design é limpo e minimalista, focando na usabilidade e na experiência do usuário. -->
+<!-- O site é compatível com dispositivos móveis, garantindo acessibilidade para todos os usuários. -->
